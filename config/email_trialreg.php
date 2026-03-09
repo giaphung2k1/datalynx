@@ -24,7 +24,7 @@
     'smtp_port' => 587,
     'smtp_user' => 'support@datalynx.com.au',
     'smtp_fullname'=>'Datalynx Support Team',
-    'smtp_pass' => 'Missing$2%4711',
+    'smtp_pass' => '',
     'stmp_secure'=>'tls',
     'smtp_timeout' => '7',
     'mailtype' => 'html',

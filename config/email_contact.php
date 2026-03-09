@@ -24,7 +24,7 @@
     'smtp_port' => 587,
     'smtp_user' => 'sales@datalynx.com.au',
     'smtp_fullname'=>'Datalynx Sales Team',
-    'smtp_pass' => 'gdjfhfgvcwtqdrjd',
+    'smtp_pass' => '',
     'stmp_secure'=>'tls',
     'smtp_timeout' => '7',
     'mailtype' => 'html',
